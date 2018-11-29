@@ -1,4 +1,4 @@
-List was made unique and ordered alphabetically with these tools simple: http://app.tntcode.com/tools/
+List was made unique and ordered alphabetically with these simple tools: http://app.tntcode.com/tools/
 <pre>0-mail.com
 0815.ru
 0clickemail.com
